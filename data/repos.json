@@ -46,21 +46,8 @@
       "url": "https://github.com/ECUST-Origin/docs"
     }
   ],
-  "members": [
-    {
-      "login": "baibaidebai",
-      "avatar_url": "https://avatars.githubusercontent.com/u/162134017?v=4",
-      "commits": 5
-    }
-  ],
+  "members": [],
   "heatmap": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
     0,
     0,
     0,
@@ -417,7 +404,14 @@
     0,
     0,
     0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
     0
   ],
-  "fetched_at": "2026-11-08T03:30:03.655500+00:00"
+  "fetched_at": "2026-11-15T03:55:20.120402+00:00"
 }
